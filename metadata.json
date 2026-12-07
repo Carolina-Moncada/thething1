@@ -1,0 +1,6 @@
+{
+  "name": "StockLedger",
+  "description": "Modular offline-first inventory, sales, procurement, and real-time analytics PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
